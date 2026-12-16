@@ -1,14 +1,11 @@
 import 'dart:io';
 
 void main() {
-  print('Enter a number:');
-  double num = double.parse(stdin.readLineSync()!);
+  String letter = stdin.readLineSync()!;
 
-  if (num > 0) {
-    print('Positive');
-  } else if (num < 0) {
-    print('Negative');
+  if (letter == 'a' || letter == 'e' || letter == 'i' || letter == 'o' || letter == 'u') {
+    print("The alphabet is a vowel");
   } else {
-    print('Zero');
+    print("The alphabet is a consonant");
   }
 }

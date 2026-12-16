@@ -1,11 +1,13 @@
 import 'dart:io';
 
 void main() {
-  print('Enter a number:');
-  int num = int.parse(stdin.readLineSync()!);
+  int a = int.parse(stdin.readLineSync()!);
+  int b = int.parse(stdin.readLineSync()!);
+  int c = int.parse(stdin.readLineSync()!);
 
-  for (int i = 1; i <= 10; i++) {
-    print('$num x $i = ${num * i}');
-  }
+  int max = a > b ? (a > c ? a : c) : (b > c ? b : c);
+  int min = a < b ? (a < c ? a : c) : (b < c ? b : c);
+
+  print("Max = $max");
+  print("Min = $min");
 }
-

@@ -1,13 +1,14 @@
 import 'dart:io';
 
 void main() {
-  print('Enter a number:');
-  int num = int.parse(stdin.readLineSync()!);
+  print("Enter the radius and length of a cylinder:");
+  double radius = double.parse(stdin.readLineSync()!);
+  double length = double.parse(stdin.readLineSync()!);
 
-  int fact = 1;
-  for (int i = 1; i <= num; i++) {
-    fact *= i;
-  }
+  double pi = 3.14159;
+  double area = radius * radius * pi;
+  double volume = area * length;
 
-  print('The factorial is: $fact');
+  print("The area is $area");
+  print("The volume is $volume");
 }

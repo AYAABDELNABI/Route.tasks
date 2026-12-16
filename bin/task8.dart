@@ -1,24 +1,28 @@
 import 'dart:io';
 
 void main() {
-  print('Enter a number:');
-  int num = int.parse(stdin.readLineSync()!);
+  String grade = stdin.readLineSync()!;
 
-  bool isPrime = true;
-  if (num <= 1) {
-    isPrime = false;
-  } else {
-    for (int i = 2; i <= num ~/ 2; i++) {
-      if (num % i == 0) {
-        isPrime = false;
-        break;
-      }
-    }
-  }
-
-  if (isPrime) {
-    print('Prime');
-  } else {
-    print('Not Prime');
+  switch (grade) {
+    case 'A':
+      print("Excellent");
+      break;
+    case 'B':
+      print("Outstanding");
+      break;
+    case 'C':
+      print("Good");
+      break;
+    case 'D':
+      print("Can Do Better");
+      break;
+    case 'F':
+      print("Failed !");
+      break;
+    case 'f':
+      print("Failed !");
+      break;
+    default:
+      print("Invalid Grade");
   }
 }
